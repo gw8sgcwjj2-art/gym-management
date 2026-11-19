@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://*.supabase.co; base-uri 'self'; form-action 'self'; object-src 'none'">
+  <title>Strength training and coaching</title>
+  <meta name="description" content="Power racks, lifting platforms and coaches on the floor. Choose a plan online and start training.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="wordmark" href="index.html" data-brand>Gym</a>
+      <nav class="site-nav" aria-label="Main">
+        <a class="nav-link" href="plans.html">Plans</a>
+        <div class="auth-nav" id="auth-nav"></div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <h1>A floor built for lifting.</h1>
+          <p>Power racks, lifting platforms and coaches on the floor. Choose a plan online and start training this week.</p>
+          <div class="hero__actions">
+            <a class="btn btn--red" href="plans.html">See plans</a>
+            <a class="btn btn--ghost" href="register.html">Create an account</a>
+          </div>
+        </div>
+        <div class="hero__bar" aria-hidden="true">
+          <svg viewBox="0 0 960 400" xmlns="http://www.w3.org/2000/svg" focusable="false">
+            <rect x="0" y="193" width="960" height="14" fill="#8f969b"/>
+            <rect x="0" y="195" width="960" height="3" fill="#b9bfc3"/>
+            <rect x="330" y="183" width="630" height="34" fill="#a3a9ae"/>
+            <rect x="330" y="186" width="630" height="4" fill="#c9ced1"/>
+
+            <g class="bar-plate bar-plate--1">
+              <rect x="360" y="30" width="40" height="340" rx="8" fill="#d2231b"/>
+              <rect x="366" y="44" width="5" height="312" rx="2.5" fill="#000" opacity=".18"/>
+              <rect x="360" y="176" width="40" height="48" fill="#000" opacity=".28"/>
+            </g>
+            <g class="bar-plate bar-plate--2">
+              <rect x="402" y="50" width="36" height="300" rx="8" fill="#1e4fa0"/>
+              <rect x="408" y="64" width="5" height="272" rx="2.5" fill="#000" opacity=".2"/>
+              <rect x="402" y="178" width="36" height="44" fill="#000" opacity=".28"/>
+            </g>
+            <g class="bar-plate bar-plate--3">
+              <rect x="440" y="70" width="32" height="260" rx="8" fill="#e6b400"/>
+              <rect x="446" y="84" width="4" height="232" rx="2" fill="#000" opacity=".15"/>
+              <rect x="440" y="180" width="32" height="40" fill="#000" opacity=".25"/>
+            </g>
+            <g class="bar-plate bar-plate--4">
+              <rect x="474" y="90" width="28" height="220" rx="7" fill="#1a7843"/>
+              <rect x="479" y="102" width="4" height="196" rx="2" fill="#000" opacity=".2"/>
+              <rect x="474" y="182" width="28" height="36" fill="#000" opacity=".28"/>
+            </g>
+            <g class="bar-plate bar-plate--5">
+              <rect x="504" y="112" width="22" height="176" rx="6" fill="#eceeef"/>
+              <rect x="508" y="122" width="3" height="156" rx="1.5" fill="#000" opacity=".15"/>
+              <rect x="504" y="184" width="22" height="32" fill="#000" opacity=".2"/>
+            </g>
+            <rect x="530" y="166" width="26" height="68" rx="4" fill="#2b2f32"/>
+            <rect x="536" y="174" width="4" height="52" rx="2" fill="#fff" opacity=".16"/>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <section class="band">
+      <div class="container">
+        <div class="band__head"><h2>Inside the gym</h2></div>
+        <dl class="floor">
+          <div class="floor__row"><dt>Strength floor</dt><dd>Power racks, lifting platforms, free weights and plate-loaded machines.</dd></div>
+          <div class="floor__row"><dt>Conditioning</dt><dd>Rowers, bikes and open turf for sled pushes and warm-ups.</dd></div>
+          <div class="floor__row"><dt>Coaching</dt><dd>Your trainer sees your attendance and can check you in at the desk.</dd></div>
+          <div class="floor__row"><dt>Your dashboard</dt><dd>Plan dates, payment history and visits in one place, on any phone.</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="band" aria-labelledby="plans-heading">
+      <div class="container">
+        <div class="band__head">
+          <h2 id="plans-heading">Plans</h2>
+          <p>Request a plan online. The front desk confirms it when you pay.</p>
+        </div>
+        <div id="plans-preview" aria-live="polite"><p class="loading">Loading plans...</p></div>
+        <p class="band__more"><a class="btn btn--ghost" href="plans.html">Compare all plans</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__grid">
+      <div>
+        <h2>Opening hours</h2>
+        <dl id="hours"></dl>
+      </div>
+      <div>
+        <h2>Members</h2>
+        <p><a href="login.html">Log in</a> or <a href="register.html">create an account</a> to see your plan, payments and attendance.</p>
+      </div>
+    </div>
+    <div class="container"><small>&copy; <span data-year></span> <span data-brand></span></small></div>
+  </footer>
+
+  <noscript><div class="notice notice--warn">This site needs JavaScript to load plans and sign you in.</div></noscript>
+  <script type="module" src="js/home.js"></script>
+</body>
+</html>
