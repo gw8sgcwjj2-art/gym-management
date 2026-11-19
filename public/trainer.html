@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://*.supabase.co; base-uri 'self'; form-action 'self'; object-src 'none'">
+  <meta name="robots" content="noindex">
+  <title>Trainer dashboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="app">
+    <aside class="sidebar">
+      <a class="wordmark" href="index.html" data-brand>Gym</a>
+      <p class="sidebar__who"><strong data-who-name></strong><span data-who-role></span></p>
+      <nav class="sidebar__nav" aria-label="Dashboard">
+        <button type="button" data-tab="overview">Overview</button>
+        <button type="button" data-tab="members">My members</button>
+        <button type="button" data-tab="attendance">Attendance</button>
+        <button type="button" data-tab="profile">Profile</button>
+      </nav>
+      <div class="sidebar__foot">
+        <a class="btn btn--ghost btn--small" href="plans.html">Plans</a>
+        <button class="btn btn--ghost btn--small" type="button" id="logout">Log out</button>
+      </div>
+    </aside>
+
+    <main class="main" id="main">
+      <section data-panel="overview" hidden>
+        <div class="main__head"><h1>Overview</h1></div>
+        <div data-body></div>
+      </section>
+      <section data-panel="members" hidden>
+        <div class="main__head"><h1>My members</h1></div>
+        <div data-body></div>
+      </section>
+      <section data-panel="attendance" hidden>
+        <div class="main__head"><h1>Attendance</h1></div>
+        <div data-body></div>
+      </section>
+      <section data-panel="profile" hidden>
+        <div class="main__head"><h1>Profile</h1></div>
+        <div data-body></div>
+      </section>
+    </main>
+  </div>
+  <script type="module" src="js/trainer.js"></script>
+</body>
+</html>

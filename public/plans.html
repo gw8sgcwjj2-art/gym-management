@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://*.supabase.co; base-uri 'self'; form-action 'self'; object-src 'none'">
+  <title>Membership plans</title>
+  <meta name="description" content="Compare membership plans and request the one that fits how you train.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="wordmark" href="index.html" data-brand>Gym</a>
+      <nav class="site-nav" aria-label="Main">
+        <a class="nav-link" href="plans.html" aria-current="page">Plans</a>
+        <div class="auth-nav" id="auth-nav"></div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-head">
+      <div class="container">
+        <h1>Plans</h1>
+        <p>Request a plan online. The front desk confirms it when you pay.</p>
+      </div>
+    </section>
+    <section class="band">
+      <div class="container">
+        <div id="plans" aria-live="polite"><p class="loading">Loading plans...</p></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__grid">
+      <div>
+        <h2>Opening hours</h2>
+        <dl id="hours"></dl>
+      </div>
+      <div>
+        <h2>Members</h2>
+        <p><a href="login.html">Log in</a> or <a href="register.html">create an account</a> to request a plan.</p>
+      </div>
+    </div>
+    <div class="container"><small>&copy; <span data-year></span> <span data-brand></span></small></div>
+  </footer>
+
+  <noscript><div class="notice notice--warn">This site needs JavaScript to load plans and sign you in.</div></noscript>
+  <script type="module" src="js/plans.js"></script>
+</body>
+</html>
