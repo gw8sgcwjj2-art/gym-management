@@ -1,0 +1,16 @@
+{
+  "name": "gym-management",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Gym management site: Supabase backend, static frontend, role-based dashboards.",
+  "type": "module",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "config": "node scripts/generate-config.mjs",
+    "dev": "node scripts/serve.mjs",
+    "test": "npm run test:unit && npm run test:sql",
+    "test:unit": "node --test",
+    "test:sql": "bash tests/sql/run.sh",
+    "test:browser": "node tests/browser/run.mjs"
+  }
+}
